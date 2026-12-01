@@ -88,10 +88,11 @@
           var items = rowsOf(group);
           var cover = coverOf(items);
           var alt = cover.alt || t(LABEL[cat]) || "";
-          var tw = cover.thumbWidth || cover.width || 1;
-          var th = cover.thumbHeight || cover.height || 1;
+          var w = cover.width || cover.thumbWidth || 1;
+          var h = cover.height || cover.thumbHeight || 1;
+          var orient = w === h ? "square" : (w > h ? "landscape" : "portrait");
           html += '<li><button type="button" class="art-tile" data-group="' + esc(group) + '" data-copyright="' + COPYRIGHT + '" aria-label="' + esc(alt) + '">' +
-            '<span class="art-img" role="img" aria-label="' + esc(alt) + '" style="background-image:' + cssUrl(base + cover.thumb) + ";--tw:" + tw + ";--th:" + th + '"></span>' +
+            '<span class="art-img" role="img" data-orient="' + orient + '" aria-label="' + esc(alt) + '" style="background-image:' + cssUrl(base + cover.thumb) + ";--w:" + w + ";--h:" + h + '"></span>' +
             '<span class="art-shield" aria-hidden="true"></span>' +
             (items.length > 1 ? '<span class="art-badge" aria-hidden="true">×' + items.length + "</span>" : "") +
             "</button></li>";
