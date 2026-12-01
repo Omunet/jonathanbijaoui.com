@@ -292,6 +292,7 @@
 
 .art-img {
   width: 100%;
+  aspect-ratio: var(--tw, 4) / var(--th, 3);
 }
 
 .lb-frame {
@@ -369,6 +370,40 @@
     display: block;
     padding: 2rem;
     color: #1a1a1a;
+  }
+}
+
+@media (max-width: 600px) {
+  .art-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    margin-left: -1.4rem;
+    margin-right: -1.4rem;
+  }
+
+  .art-tile {
+    border: 0;
+    border-radius: 0;
+  }
+
+  .art-img {
+    aspect-ratio: 1 / 1;
+    background-position: center;
+    background-size: cover;
+  }
+
+  .art-badge {
+    top: 3px;
+    right: 3px;
+    padding: 0 0.22rem;
+    border-radius: 2px;
+    font-size: 0.62rem;
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+
+  .art-grid .empty-tile {
+    grid-column: 1 / -1;
   }
 }
 

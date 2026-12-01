@@ -91,7 +91,7 @@
           var tw = cover.thumbWidth || cover.width || 1;
           var th = cover.thumbHeight || cover.height || 1;
           html += '<li><button type="button" class="art-tile" data-group="' + esc(group) + '" data-copyright="' + COPYRIGHT + '" aria-label="' + esc(alt) + '">' +
-            '<span class="art-img" role="img" aria-label="' + esc(alt) + '" style="background-image:' + cssUrl(base + cover.thumb) + ";aspect-ratio:" + tw + " / " + th + '"></span>' +
+            '<span class="art-img" role="img" aria-label="' + esc(alt) + '" style="background-image:' + cssUrl(base + cover.thumb) + ";--tw:" + tw + ";--th:" + th + '"></span>' +
             '<span class="art-shield" aria-hidden="true"></span>' +
             (items.length > 1 ? '<span class="art-badge" aria-hidden="true">×' + items.length + "</span>" : "") +
             "</button></li>";
