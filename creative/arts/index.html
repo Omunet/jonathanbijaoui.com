@@ -4,7 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arts — Jonathan Bijaoui</title>
-  <meta name="description" content="Drawings, paintings, sculptures, and other work.">
+  <meta name="description" content="Paintings, drawings, digital drawings, and sculptures by Jonathan Bijaoui.">
+  <meta name="copyright" content="© Jonathan Loong Bijaoui">
+  <meta name="robots" content="noimageindex">
   <meta name="theme-color" content="#02050C">
   <meta name="color-scheme" content="dark">
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -14,7 +16,7 @@
   <meta property="og:site_name" content="Jonathan Bijaoui">
   <meta property="og:url" content="https://jonathanbijaoui.com/creative/arts/">
   <meta property="og:title" content="Arts — Jonathan Bijaoui">
-  <meta property="og:description" content="Drawings, paintings, sculptures, and other work.">
+  <meta property="og:description" content="Paintings, drawings, digital drawings, and sculptures by Jonathan Bijaoui.">
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:locale:alternate" content="es_ES">
@@ -140,18 +142,34 @@
   <main class="content-page gallery-page" id="contenido">
     <p class="crumbs"><a href="/creative/" data-i18n="nav.creative">Creative</a> <span aria-hidden="true">&gt;</span> <span data-i18n="creative.arts">Arts</span></p>
     <h1 data-i18n="arts.heading">Arts</h1>
-    <div class="filters" id="gallery-filters" role="toolbar" aria-label="Filters" data-i18n-aria="creative.filters">
-      <button type="button" data-filter="all" aria-pressed="true" data-i18n="creative.filterAll">All</button>
-      <button type="button" data-filter="drawings" aria-pressed="false" data-i18n="creative.drawings">Drawings</button>
-      <button type="button" data-filter="paintings" aria-pressed="false" data-i18n="creative.paintings">Paintings</button>
-      <button type="button" data-filter="sculptures" aria-pressed="false" data-i18n="creative.sculptures">Sculptures</button>
-      <button type="button" data-filter="other" aria-pressed="false" data-i18n="creative.other">Other</button>
+    <nav class="art-anchors" aria-label="Artwork sections" data-i18n-aria="creative.sections">
+      <a href="#paintings" data-i18n="creative.paintings">Paintings</a>
+      <a href="#drawings" data-i18n="creative.drawings">Drawings</a>
+      <a href="#digital" data-i18n="creative.digital">Digital drawings</a>
+      <a href="#sculptures" data-i18n="creative.sculptures">Sculptures</a>
+    </nav>
+    <div class="art-gallery" id="art-gallery" data-copyright="© Jonathan Loong Bijaoui">
+      <section class="art-section" id="paintings" aria-labelledby="paintings-heading">
+        <h2 id="paintings-heading" data-i18n="creative.paintings">Paintings</h2>
+        <ul class="art-grid" data-section="paintings"></ul>
+      </section>
+      <section class="art-section" id="drawings" aria-labelledby="drawings-heading">
+        <h2 id="drawings-heading" data-i18n="creative.drawings">Drawings</h2>
+        <ul class="art-grid" data-section="drawings"></ul>
+      </section>
+      <section class="art-section" id="digital" aria-labelledby="digital-heading">
+        <h2 id="digital-heading" data-i18n="creative.digital">Digital drawings</h2>
+        <ul class="art-grid" data-section="digital"></ul>
+      </section>
+      <section class="art-section" id="sculptures" aria-labelledby="sculptures-heading">
+        <h2 id="sculptures-heading" data-i18n="creative.sculptures">Sculptures</h2>
+        <ul class="art-grid" data-section="sculptures"></ul>
+      </section>
     </div>
-    <ul class="gallery-grid" id="gallery-grid"></ul>
     <p class="instagram-link"><a href="https://www.instagram.com/unwomun/" target="_blank" rel="noopener noreferrer" data-external="creative.instagram"><span data-i18n="creative.instagram">See more on Instagram</span><span class="visually-hidden"> (<span data-i18n="nav.newTab">Opens in a new tab</span>)</span></a></p>
   </main>
-  <div class="lightbox" id="lightbox" hidden>
-    <div class="lightbox-dialog" id="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" tabindex="-1">
+  <div class="lightbox" id="lightbox" hidden data-copyright="© Jonathan Loong Bijaoui">
+    <div class="lightbox-dialog" id="lightbox-dialog" role="dialog" aria-modal="true" aria-label="Artwork" tabindex="-1">
       <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">
         <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
       </button>
@@ -161,13 +179,14 @@
       <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M9.5 5.5 16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
       </button>
-      <figure>
-        <img id="lightbox-img" alt="">
-        <figcaption>
-          <h2 id="lightbox-title"></h2>
-          <p id="lightbox-caption"></p>
-        </figcaption>
-      </figure>
+      <div class="lb-frame">
+        <div class="lb-img" id="lightbox-img" role="img"></div>
+        <span class="art-shield" aria-hidden="true"></span>
+      </div>
+      <p class="lb-meta">
+        <span id="lightbox-count"></span>
+        <span id="lightbox-stage" hidden></span>
+      </p>
     </div>
   </div>
   <footer class="site-footer">
