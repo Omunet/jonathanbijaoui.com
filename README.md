@@ -40,6 +40,6 @@ Open `http://127.0.0.1:8787/`. Wait about three seconds after opening the form b
 
 ## Theme
 
-Page background `#0A1130`, brand navy `#001221`, mark `#F9F9F9`. The accent used by the contact form, the send button, and the selected language is dark blood red `#7A0A0A` (hover `#8E1010`) with light text.
+Page background is midnight `#02050C`. Cards and panels are a slightly lighter blue, `#0C1828`. Text is `#E8EEF5`, secondary text `#A9B8C9`. The accent on the contact form, the send button, and the selected language is dark blood red `#7A0A0A` (hover `#8E1010`) with light text.
 
 There are no analytics scripts and no third-party trackers. Cinzel is self-hosted under the SIL Open Font License (`assets/fonts/OFL.txt`).
