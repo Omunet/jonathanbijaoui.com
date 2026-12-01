@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV — Jonathan Bijaoui</title>
+  <meta name="description" content="Curriculum vitae of Jonathan Bijaoui.">
+  <meta name="theme-color" content="#0A1130">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="canonical" href="https://jonathanbijaoui.com/cv/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Jonathan Bijaoui">
+  <meta property="og:url" content="https://jonathanbijaoui.com/cv/">
+  <meta property="og:title" content="CV — Jonathan Bijaoui">
+  <meta property="og:description" content="Curriculum vitae of Jonathan Bijaoui.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="zh_CN">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/cv.css">
+  <style>html,body{background:#0A1130;color:#F9F9F9}</style>
+  <script>
+    try {
+      var map = { en: "en", fr: "fr", es: "es", zh: "zh-Hans", "zh-Hans": "zh-Hans", "zh-CN": "zh-Hans" };
+      var q = new URLSearchParams(location.search).get("lang");
+      var chosen = map[q] || "";
+      if (!chosen) {
+        var saved = localStorage.getItem("jb-lang");
+        chosen = map[saved] || "en";
+      }
+      document.documentElement.lang = chosen;
+    } catch (e) {}
+  </script>
+</head>
+<body data-page="cv">
+  <header class="site-header">
+    <a class="skip" href="#contenido" data-i18n="skip">Skip to content</a>
+    <nav class="social" aria-hidden="true">
+      <ul></ul>
+    </nav>
+    <nav class="icon-nav" aria-label="Menu" data-i18n-aria="icon.nav">
+      <ul>
+        <li>
+          <a class="icon-external" href="https://omun.net" target="_blank" rel="noopener noreferrer" data-external="icon.omun" data-external-aria aria-label="Omun. Opens in a new tab." title="Omun. Opens in a new tab.">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M14 5h5v5M19 5 10.5 13.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path><path d="M11 5H6.5A1.5 1.5 0 0 0 5 6.5v11A1.5 1.5 0 0 0 6.5 19h11a1.5 1.5 0 0 0 1.5-1.5V13" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+          </a>
+        </li>
+        <li>
+          <a href="/creative/" data-i18n-aria="icon.creative" data-i18n-title="icon.creative" aria-label="Creative" title="Creative">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M12 3.4 13.7 9h5.9l-4.8 3.5 1.8 5.7L12 14.8 7.4 18.2 9.2 12.5 4.4 9h5.9L12 3.4z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+          </a>
+        </li>
+        <li>
+          <a href="/cv/" aria-current="page" data-i18n-aria="icon.cv" data-i18n-title="icon.cv" aria-label="CV" title="CV">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M7 3.5h7.2L19 8.2V20.5H7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path><path d="M14 3.6V8.4H19M9.2 12.2h5.6M9.2 15.4h5.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+          </a>
+        </li>
+
+
+        <li class="contact">
+          <button type="button" class="contact-btn" id="contact-btn" aria-haspopup="dialog" aria-expanded="false" aria-controls="contact-panel" data-i18n-aria="icon.contact" data-i18n-title="icon.contact" aria-label="Contact" title="Contact">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M8 4.2h2.1l1.1 2.9-1.5 1a11.2 11.2 0 0 0 5.2 5.2l1-1.5 2.9 1.1v2.1c0 .7-.5 1.3-1.2 1.4A14.4 14.4 0 0 1 6.6 5.4c.1-.7.7-1.2 1.4-1.2z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+          </button>
+          <div id="contact-panel" class="contact-panel" role="dialog" aria-modal="false" aria-labelledby="contact-heading" hidden>
+            <div class="contact-head">
+              <h2 id="contact-heading" data-i18n="form.title">Contact</h2>
+              <button type="button" class="contact-close" id="contact-close" data-i18n-aria="form.close" aria-label="Close">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path></svg>
+              </button>
+            </div>
+            <form id="contact-form" class="contact-form" action="#" method="post">
+              <div class="field-row">
+                <div class="field">
+                  <label for="contact-name"><span data-i18n="form.name">Name</span></label>
+                  <input id="contact-name" name="name" type="text" autocomplete="given-name" required maxlength="80">
+                </div>
+                <div class="field">
+                  <label for="contact-surname"><span data-i18n="form.surname">Surname</span> <span class="opt" data-i18n="form.optional">optional</span></label>
+                  <input id="contact-surname" name="surname" type="text" autocomplete="family-name" maxlength="80">
+                </div>
+              </div>
+              <div class="field">
+                <label for="contact-email"><span data-i18n="form.email">Email</span></label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120">
+              </div>
+              <div class="field">
+                <label for="contact-phone"><span data-i18n="form.phone">Phone</span> <span class="opt" data-i18n="form.optional">optional</span></label>
+                <input id="contact-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="40" pattern="[0-9 +().-]{0,40}">
+              </div>
+              <div class="field">
+                <label for="contact-message"><span data-i18n="form.message">Message</span></label>
+                <textarea id="contact-message" name="message" rows="4" required maxlength="4000"></textarea>
+              </div>
+              <div class="hp" aria-hidden="true">
+                <label for="contact-company">Company</label>
+                <input id="contact-company" name="company" type="text" tabindex="-1" autocomplete="off">
+              </div>
+              <button type="button" class="attach-btn" id="contact-attach">
+                <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M21.44 11.05 12.25 20.24a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+                <span data-i18n="form.attach">Attach files</span>
+              </button>
+              <input id="contact-file" class="file-input" type="file" accept="image/*,video/*,application/pdf" multiple tabindex="-1" aria-hidden="true">
+              <ul class="file-list" id="contact-files" data-i18n-aria="form.fileList" aria-label="Attached files"></ul>
+              <p class="file-total" id="contact-total" hidden></p>
+              <p class="consent">
+                <input id="contact-consent" name="consent" type="checkbox" required>
+                <label for="contact-consent"><span data-i18n="form.consentBefore">I agree that my information may be used to answer this message, as described in the </span></label><a href="/privacy.html" target="_blank" rel="noopener" data-i18n="form.privacy">privacy policy</a><span data-i18n="form.consentAfter">.</span>
+              </p>
+              <div class="form-notice">
+                <p data-i18n="form.notice">The purpose is to answer your message. The legal basis is your consent. This site stores nothing: the message and files are sent by email and kept only as long as needed to reply, then deleted. To ask about your information (access, correction, deletion, and so on), use this form. You can also contact your local data protection authority.</p>
+                <p data-i18n="form.noticeAge">If you are under 16, use this form only with permission from a parent or guardian.</p>
+                <p data-i18n="form.noticeSensitive">Do not send sensitive information, or photos or videos of other people, without their permission.</p>
+                <p><a href="/privacy.html" target="_blank" rel="noopener" data-i18n="form.noticePolicy">Privacy policy</a></p>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="contact-send" id="contact-send" data-i18n="form.send">Send</button>
+              </div>
+              <p id="contact-status" class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </li>
+      </ul>
+    </nav>
+    <div class="lang">
+      <button type="button" class="lang-btn" id="lang-btn" aria-haspopup="listbox" aria-expanded="false" aria-controls="lang-menu" aria-label="Choose language" data-i18n-aria="lang.label">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.25" fill="none" stroke="currentColor" stroke-width="1.6"></circle><path d="M3.75 12h16.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"></path><path d="M12 3.75c2.35 2.55 3.55 5.35 3.55 8.25s-1.2 5.7-3.55 8.25c-2.35-2.55-3.55-5.35-3.55-8.25s1.2-5.7 3.55-8.25z" fill="none" stroke="currentColor" stroke-width="1.6"></path></svg>
+      </button>
+      <ul class="lang-menu" id="lang-menu" role="listbox" aria-labelledby="lang-btn" hidden>
+        <li role="none"><button type="button" role="option" lang="en" data-lang="en" aria-selected="true">English</button></li>
+        <li role="none"><button type="button" role="option" lang="fr" data-lang="fr" aria-selected="false">Français</button></li>
+        <li role="none"><button type="button" role="option" lang="es" data-lang="es" aria-selected="false">Español</button></li>
+        <li role="none"><button type="button" role="option" lang="zh-Hans" data-lang="zh" aria-selected="false">中文</button></li>
+      </ul>
+    </div>
+  </header>
+  <main class="content-page cv-page" id="contenido">
+    <header class="cv-head cv-card">
+      <img class="cv-portrait" src="/assets/jb-portrait.jpg" width="640" height="831" alt="Portrait of Jonathan Bijaoui" data-i18n-alt="cv.portraitAlt">
+      <div>
+        <h1>Jonathan Bijaoui</h1>
+        <p class="cv-lead" data-i18n="cv.citizen">French/EU citizen - Spanish NIE - Barcelona</p>
+        <p class="cv-lead" data-i18n="cv.background">International background and experience (Asia - Europe - Canada)</p>
+        <div class="cv-actions no-print">
+          <button type="button" class="cv-btn js-contact" data-i18n="cv.touch">Get in touch</button>
+          <a class="cv-btn cv-btn-ghost" href="/assets/jb-cv.pdf" download data-i18n="cv.download">Download PDF</a>
+        </div>
+      </div>
+    </header>
+    <section aria-labelledby="cv-proficiency">
+      <h2 id="cv-proficiency" data-i18n="cv.proficiency">Proficiency</h2>
+      <ul class="chips">
+          <li class="chip" data-i18n="cv.p1">Professional Communication</li>
+          <li class="chip" data-i18n="cv.p2">Web Design / UI / UX</li>
+          <li class="chip" data-i18n="cv.p3">CRM UI / UX</li>
+          <li class="chip" data-i18n="cv.p4">Project Management</li>
+          <li class="chip" data-i18n="cv.p5">International Risk Management</li>
+          <li class="chip" data-i18n="cv.p6">IT integration and scaling</li>
+          <li class="chip" data-i18n="cv.p7">Bilingual English / French</li>
+          <li class="chip" data-i18n="cv.p8">Conversational Spanish</li>
+          <li class="chip" data-i18n="cv.p9">Multicultural background</li>
+      </ul>
+      <p class="cv-tools" data-i18n="cv.tools">Adobe Suite (InDesign, Photoshop, Illustrator) - AI tools: Grok, Gemini, Cursor - Quick to learn new CRM/ERP systems.</p>
+    </section>
+    <section aria-labelledby="cv-experience">
+      <h2 id="cv-experience" data-i18n="cv.experience">Experience</h2>
+      <div class="cv-columns">
+        <div>
+          <h3 data-i18n="cv.management">Management</h3>
+          <div class="timeline">
+          <article class="job">
+            <p class="job-when">2024/25</p>
+            <h4>Culligan — <span data-i18n="cv.m1role">OTC Specialist & UX/UI Consultant</span></h4>
+            <p data-i18n="cv.m1detail">In-house CRM (Activewhere) development and deployment</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2021/22</p>
+            <h4>La Caverne d'Art &amp; Miss — <span data-i18n="cv.m2role">Project Manager</span></h4>
+            <p data-i18n="cv.m2detail">Creation and builds of Art Gallery, Paris</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2020/21</p>
+            <h4><span data-i18n="cv.m3org">House renovation</span> — <span data-i18n="cv.m3role">Project Manager</span></h4>
+            <p data-i18n="cv.m3detail">Interior design, landscaping & builds, Paris</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2018/19</p>
+            <h4>Alpenblick — <span data-i18n="cv.m4role">Digital Transition Consultant</span></h4>
+            <p data-i18n="cv.m4detail">Tourism, Austria</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2012/15</p>
+            <h4>Asia Global Risk Ltd. — <span data-i18n="cv.m5role">Assistant COO</span></h4>
+            <p data-i18n="cv.m5detail">Risk Management Consultancy, Asia</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2014</p>
+            <h4>Vitacare Sdn. Bhd. — <span data-i18n="cv.m6role">CRM Consultant</span></h4>
+            <p data-i18n="cv.m6detail">Pharmaceuticals, Malaysia</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2012/15</p>
+            <h4>Armorfilm Sdn. Bhd. — <span data-i18n="cv.m7role">Consultant</span></h4>
+            <p data-i18n="cv.m7detail">Security films for glass, Malaysia</p>
+          </article>
+          </div>
+        </div>
+        <div>
+          <h3 data-i18n="cv.clientService">Client Service</h3>
+          <div class="timeline">
+          <article class="job">
+            <p class="job-when">2022/24</p>
+            <h4>TelePerformance — <span data-i18n="cv.c1role">Moderator</span></h4>
+            <p data-i18n="cv.c1detail">Content moderation, Barcelona</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2019/20</p>
+            <h4>CPM — <span data-i18n="cv.c2role">Client Services</span></h4>
+            <p data-i18n="cv.c2detail">Call Center, Barcelona</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2016/17</p>
+            <h4>Sushi Shop — <span data-i18n="cv.c3role">Assistant Manager</span></h4>
+            <p data-i18n="cv.c3detail">Restaurant chain, Paris</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2015/16</p>
+            <h4>Hard Rock Cafe — <span data-i18n="cv.c4role">Service</span></h4>
+            <p data-i18n="cv.c4detail">American Restaurant, Paris</p>
+          </article>
+          <article class="job">
+            <p class="job-when">2010/11</p>
+            <h4>Vago — <span data-i18n="cv.c5role">Service</span></h4>
+            <p data-i18n="cv.c5detail">Italian Restaurant, Montreal</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section aria-labelledby="cv-education">
+      <h2 id="cv-education" data-i18n="cv.education">Education</h2>
+      <ul class="edu-grid">
+        <li class="edu-card" data-i18n="cv.e1">RMIT Bachelor's Communication (Minor Marketing Strategy, Vietnam/Australia, 2015)</li>
+        <li class="edu-card" data-i18n="cv.e2">McGill Bachelor's Business Commerce (Minor Project Management, Canada, 2010)</li>
+        <li class="edu-card" data-i18n="cv.e3">Open University Marketing Management 2013</li>
+        <li class="edu-card" data-i18n="cv.e4">IELTS International English Proficiency, France, 2008</li>
+        <li class="edu-card" data-i18n="cv.e5">Gobelins l'école de l'image, Graphics Industry, France, 2011</li>
+        <li class="edu-card" data-i18n="cv.e6">French Scientific Baccalaureate with distinction, France, 2007</li>
+      </ul>
+    </section>
+    <section aria-labelledby="cv-skills">
+      <h2 id="cv-skills" data-i18n="cv.skills">Skills</h2>
+      <div class="skill-grid">
+        <div class="skill-group">
+          <h3 data-i18n="cv.interpersonal">Interpersonal</h3>
+          <ul>
+            <li data-i18n="cv.social">Social (Spontaneous, Curious, Listener)</li>
+            <li data-i18n="cv.professional">Professional (Adaptable, Rigorous, Quick Learner)</li>
+            <li data-i18n="cv.organised">Organised (Punctuality, Planning, Reactivity)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="cv.creativeGroup">Creative</h3>
+          <ul>
+            <li data-i18n="cv.artsSkill">Arts (Fine Arts, Digital, Music)</li>
+            <li data-i18n="cv.designSkill">Design (Multimedia, Architecture, Branding)</li>
+            <li data-i18n="cv.entrepreneur">Entrepreneur (Communication, Projects, Creative process)</li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3 data-i18n="cv.active">Active</h3>
+          <ul>
+            <li data-i18n="cv.martial">Martial Arts (Self-defense, Self-management, Respect)</li>
+            <li data-i18n="cv.sports">Sports (Player, Assistant Coach, Coach)</li>
+            <li data-i18n="cv.interests">Interests (Chess, Space, Technology)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p class="footer-name">Jonathan Bijaoui</p>
+    <p data-i18n="footer.note">Personal site</p>
+    <p class="legal-links">
+      <a href="/privacy.html" data-i18n="legal.privacy">Privacy</a>
+    </p>
+  </footer>
+  <script src="/js/main.js"></script>
+</body>
+</html>

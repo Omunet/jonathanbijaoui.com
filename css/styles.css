@@ -420,7 +420,8 @@ html[lang="zh-Hans"] .contact-head h2,
 html[lang="zh-Hans"] .content-page h1,
 html[lang="zh-Hans"] .content-page h2,
 html[lang="zh-Hans"] .legal-page h1,
-html[lang="zh-Hans"] .projects-page h1,
+html[lang="zh-Hans"] .cv-page h1,
+html[lang="zh-Hans"] .cv-page h2,
 html[lang="zh-Hans"] .legal-home {
   letter-spacing: 0.04em;
 }

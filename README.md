@@ -6,14 +6,13 @@ English is the default language. The same pages are also available in French, Sp
 
 ## Pages
 
-- **Home** (`index.html`): the mark, centered, and the menu.
-- **Projects** (`projects/`): a grid of placeholder cards. To add one, edit the `PROJECTS` list in `projects/index.html` and put the image in `assets/projects/`.
-- **Creative** (`creative/`): placeholder page.
-- **Services** (`services/`): placeholder page.
+- **Home** (`index.html`): the mark, with the text menu under it.
+- **Creative** (`creative/`): links to Arts and Photography. See [`creative/README.md`](creative/README.md) to add images.
+- **CV** (`cv/`): curriculum vitae. A print stylesheet is included, and `/assets/jb-cv.pdf` is the downloadable copy.
 - **Privacy** (`privacy.html`): privacy policy for this personal site.
 - **404** (`404.html`): missing pages.
 
-The word menu on the home page is Projects, Creative, Services, then Contact. Contact opens the form. The icon menu in the header is on every page.
+The word menu on the home page is Omun, Creative, CV, then Contact. Omun opens https://omun.net in a new tab. Contact opens the form. The same items are in the icon menu on every page. The globe stays at the top right of the header.
 
 ## Languages
 
