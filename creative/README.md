@@ -4,22 +4,32 @@ Images are not loaded from Instagram. Add files in this repository, then list th
 
 ## Arts
 
-1. Put the image in `assets/creative/arts/`.
-2. Add an object to `creative/arts/works.json`:
+The Arts page is one gallery with four sections: Paintings, Drawings, Digital drawings, and Sculptures. Each tile is one `group`. Photos that share a `group` open together in the lightbox, in `order`.
+
+Full-size files go in `assets/creative/arts/`. Thumbnails go in `assets/creative/arts/thumbs/`. List them in `creative/arts/works.json`:
 
 ```json
 {
-  "file": "sketch.jpg",
-  "title": "Title",
-  "year": "2024",
-  "category": "drawings",
-  "caption": "Short caption",
-  "width": 1200,
-  "height": 1600
+  "file": "example-01.jpg",
+  "thumb": "thumbs/example-01.jpg",
+  "title": "",
+  "year": "",
+  "category": "paintings",
+  "caption": "",
+  "group": "example",
+  "order": 1,
+  "stage": null,
+  "kind": "view",
+  "cover": true,
+  "width": 2000,
+  "height": 1500,
+  "thumb_width": 600,
+  "thumb_height": 450,
+  "alt": "Painting by Jonathan Loong Bijaoui"
 }
 ```
 
-`file` is required. Every other field is optional. `category` is `drawings`, `paintings`, `sculptures`, or `other`. `width` and `height` are the pixel size of the file, used so the grid does not jump while the image loads.
+`category` is `paintings`, `drawings`, `digital`, or `sculptures`. `title`, `year`, and `caption` stay empty. `stage` is a number only for chronological stages of the same work, otherwise `null`. One item in the group has `"cover": true`.
 
 ## Photography
 
